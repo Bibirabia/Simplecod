@@ -1,0 +1,12 @@
+body{
+    background-color: antiquewhite;
+    text-align: center;
+}
+h1{
+    color: cadetblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+img{
+    border: 15px chocolate solid;
+}
